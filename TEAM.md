@@ -5,7 +5,7 @@ Tên nhóm: NguyenTaiMinhHuy (cá nhân) · Lớp: L3B · Repo: K5-L3B-Track3-Da
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Tài Minh Huy (trưởng nhóm) | 2A202603828 | Thực hiện bài cá nhân | Chưa |
+| 1 | Nguyễn Tài Minh Huy (trưởng nhóm) | 2A202603828 | Thực hiện bài cá nhân | Đã nộp link LMS |
 
 # Cá nhân
 
